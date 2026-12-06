@@ -1,0 +1,12 @@
+[project]
+name = "oea-practica4"
+version = "0.1.0"
+description = "Práctica 4 de Optimización Exacta y Aproximada (UPM)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nnfs>=0.5.1",
+    "opencv-python>=5.0.0.93",
+]
